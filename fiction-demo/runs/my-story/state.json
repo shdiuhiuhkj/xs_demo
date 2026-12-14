@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "run_id": "9f22df3073644fa382f105dcfaeb1c02",
+  "phase": "awaiting_sample_review",
+  "provider": "manual",
+  "model": "manual",
+  "brief": {
+    "genre": "古言市井爽文",
+    "audience": "知乎故事读者",
+    "experience": "第一人称口语，群像喜剧，不靠取证和维权反制",
+    "constraints": [],
+    "target_chars": 4000,
+    "scene_count": 4,
+    "question": "有哪些扮猪吃老虎的大女主爽文"
+  },
+  "created_at": "2026-12-14T04:46:05.291827+00:00",
+  "active": {
+    "design": "design-v001",
+    "sample": "sample-v002"
+  },
+  "hashes": {
+    "design-v001": "45271af2e06fc961b64a8e3a8c65beaea62faa005ddc17c0c91028052101f99d",
+    "sample-v001": "a7e0f26150de92f427da9414f164081d862ee2ad21982c2c541a4243006617e7",
+    "sample-v002": "f7bd6aafed50b90fa035298360e5fd96c370f390c11d269b41ae95df75c14317"
+  },
+  "approvals": {
+    "design": "design-v001"
+  },
+  "pending": null,
+  "scene_cursor": 0,
+  "revision_counts": {
+    "design": 0,
+    "sample": 1,
+    "final": 0
+  },
+  "feedback": {
+    "sample": "开头第37—39段重复写“一身绸子”，只保留一处。"
+  },
+  "audit": [
+    {
+      "at": "2026-12-14T04:46:05.292357+00:00",
+      "event": "created",
+      "provider": "manual",
+      "model": "manual"
+    },
+    {
+      "at": "2026-12-14T04:46:05.397685+00:00",
+      "event": "request_prepared",
+      "request_id": "0715fecbecfc452c8e74b63035f6ba3b",
+      "task": "design"
+    },
+    {
+      "at": "2026-12-14T04:46:52.975922+00:00",
+      "event": "response_accepted",
+      "request_id": "0715fecbecfc452c8e74b63035f6ba3b",
+      "task": "design",
+      "version": "design-v001"
+    },
+    {
+      "at": "2026-12-14T05:31:14.959203+00:00",
+      "event": "human_approval_recorded",
+      "stage": "design",
+      "version": "design-v001",
+      "note": "人工通过：误会引擎只靠“会不会打”一条规矩，无取证维权要素",
+      "boundary": "CLI操作记录，非身份认证；仅应由用户明确决定后执行"
+    },
+    {
+      "at": "2026-12-14T05:31:15.067277+00:00",
+      "event": "request_prepared",
+      "request_id": "419403fbd97a4949ab642b2428228208",
+      "task": "sample"
+    },
+    {
+      "at": "2026-12-14T05:33:54.375352+00:00",
+      "event": "response_accepted",
+      "request_id": "419403fbd97a4949ab642b2428228208",
+      "task": "sample",
+      "version": "sample-v001"
+    },
+    {
+      "at": "2026-12-14T05:34:13.800802+00:00",
+      "event": "revision_requested",
+      "stage": "sample",
+      "base": "sample-v001",
+      "feedback": "开头第37—39段重复写“一身绸子”，只保留一处。",
+      "invalidated": [
+        "sample"
+      ]
+    },
+    {
+      "at": "2026-12-14T05:34:13.917214+00:00",
+      "event": "request_prepared",
+      "request_id": "613c7c163cef4db3aeb3140948b97dbe",
+      "task": "sample"
+    },
+    {
+      "at": "2026-12-14T05:34:29.684518+00:00",
+      "event": "response_accepted",
+      "request_id": "613c7c163cef4db3aeb3140948b97dbe",
+      "task": "sample",
+      "version": "sample-v002"
+    }
+  ],
+  "knowledge_sha256": "1f7724724482b44c98a16c8493368b1646de0f181b0d96011ec5c05756d7f5d5",
+  "budget": {
+    "max_calls": 24,
+    "max_tokens": 200000,
+    "max_output_tokens": 6000,
+    "calls": 3,
+    "reserved_tokens": 62861,
+    "reported_tokens": 0,
+    "usage_unknown_calls": 3
+  },
+  "updated_at": "2026-12-14T05:34:29.684922+00:00",
+  "revision_base": {
+    "sample": "sample-v001"
+  }
+}

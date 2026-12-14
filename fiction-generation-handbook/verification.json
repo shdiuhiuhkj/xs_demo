@@ -1,0 +1,26 @@
+{
+  "verified_at": "2026-12-11T09:36:22.271423+00:00",
+  "online_url": "https://docs.corp.kuaishou.com/d/home/fcAA6IS_hqAx2pd_1mQFSJhFv",
+  "local_path": "/Users/feidu/Desktop/demo2/fiction-generation-handbook/小说创作与AI生文经验手册.md",
+  "online_readback_path": "/Users/feidu/Desktop/demo2/.docs-cli/kim-runs/kim-run-20261211093604-78366-89b7e88d/stdout.raw",
+  "normalized_online_local_match": true,
+  "normalization": "Plain-text fence language label; table separator spacing; trailing whitespace; blank lines outside code only",
+  "local_sha256": "9698a7bfc23260a446a4bbdbff685efcef4336b6e8e88b6d2a180173500282a2",
+  "online_sha256": "d725bb99bf555f434846e94a6d73687be0d906a3505e24145d856387b3047457",
+  "main_sections": 10,
+  "literature_rules": 14,
+  "ai_rules": 8,
+  "stages": 8,
+  "prompt_templates": 8,
+  "experiment_designs_not_run": 4,
+  "source_count": 4,
+  "verified_image_hashes": 26,
+  "top_level_comments": 62,
+  "loaded_replies": 47,
+  "comment_references_exist": true,
+  "limitations": [
+    "Comments are a loaded sample, not all comments.",
+    "Original fiction, popularity claims and method effects are not independently verified.",
+    "No experiments, automatic learning service or publication workflow were run."
+  ]
+}

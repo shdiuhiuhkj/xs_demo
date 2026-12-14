@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+
+# 本地工具运行痕迹
+.docs-cli/
+
+# 第三方小说原文，仅本地用于统计，不随仓库分发
+style-corpus/0*.txt
+
+# 可再生的模拟走查产物（python3 demo_walkthrough.py 可重建）
+fiction-demo/runs/walkthrough-verified/
+
+# 运行锁，不随仓库分发
+fiction-demo/runs/*/.lock

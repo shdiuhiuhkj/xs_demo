@@ -1,0 +1,1 @@
+{"url":"https://docs.corp.kuaishou.com/d/home/fcAA6IS_hqAx2pd_1mQFSJhFv","targets":[{"id":"example","text":"她已替父亲安排新地方，父亲不知道；她以为他只是在舍不得旧店。","kind":"text"}],"actions":[{"type":"replace-text","target":"example","replacementText":"她已替父亲安排新地方，自以为父亲还不知道；她以为他只是在舍不得旧店。"}]}

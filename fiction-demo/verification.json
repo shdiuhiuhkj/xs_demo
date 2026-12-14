@@ -1,0 +1,20 @@
+{
+  "verified_at": "2026-12-14T04:44:40.885398+00:00",
+  "tests_exit_code": 0,
+  "tests_log": "/Users/feidu/Desktop/demo2/fiction-demo/test-results.log",
+  "walkthrough_matches_versioned_final": true,
+  "both_approval_gates_blocked": true,
+  "final_export_without_human_final_approval": true,
+  "style_check_corpus_files": 4,
+  "style_check_zero_false_positive": true,
+  "real_external_model_api_tested": false,
+  "transport_tested": "localhost OpenAI-compatible stub only",
+  "literary_quality_validated": false,
+  "source_hashes": {
+    "fiction_demo/__init__.py": "387aed9ffc6d7df62f3503926caf129792e424019e2afc718f6736e9c4233033",
+    "fiction_demo/__main__.py": "21d85a70673b797571f773471cfb6f8da79a8e86ba80e1d5b2097b63edfb29fe",
+    "fiction_demo/engine.py": "8efcc6da43081460ef263c153d99edc41c2b34eb1796b2278114b227d9f90036",
+    "fiction_demo/prompts.py": "4abb978308d574a8a40eb042a523aefb435064552b3ce7c81b1107f7f0e4833e",
+    "fiction_demo/provider.py": "6672ca0e864cf8fa1bbef84f99d29dcd6fcb33436f4678be27b2ef63ad0f3a61"
+  }
+}
